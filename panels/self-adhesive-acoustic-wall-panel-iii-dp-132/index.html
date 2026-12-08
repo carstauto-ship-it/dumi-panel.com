@@ -58,7 +58,12 @@
 	<div class="product">
 		<div>
 			<div class="gallery">
-				<img src="/assets/img/dumi-DP-132.jpg" alt="Self-Adhesive Acoustic Wall Panel III — Acoustic Wall Panels by DUMI Panel" width="800" height="800" fetchpriority="high">
+				<div class="gmain"><img id="gmain" src="/assets/img/dumi-DP-132.jpg" alt="Self-Adhesive Acoustic Wall Panel III — Acoustic Wall Panels by DUMI Panel" width="1000" height="1000" fetchpriority="high"></div>
+				<div class="gthumbs">
+					<button type="button" class="gthumb on" data-full="/assets/img/dumi-DP-132.jpg" aria-label="Full panel view"><img src="/assets/img/dumi-DP-132.jpg" alt="Self-Adhesive Acoustic Wall Panel III — Acoustic Wall Panels by DUMI Panel — full view" width="200" height="200" loading="lazy"></button>
+					<button type="button" class="gthumb" data-full="/assets/img/detail/132-d1.jpg" aria-label="Surface detail"><img src="/assets/img/detail/132-d1.jpg" alt="Self-Adhesive Acoustic Wall Panel III — Acoustic Wall Panels by DUMI Panel — surface texture detail" width="200" height="200" loading="lazy"></button>
+					<button type="button" class="gthumb" data-full="/assets/img/detail/132-d2.jpg" aria-label="Close-up detail"><img src="/assets/img/detail/132-d2.jpg" alt="Self-Adhesive Acoustic Wall Panel III — Acoustic Wall Panels by DUMI Panel — close-up detail of slat spacing and edge" width="200" height="200" loading="lazy"></button>
+				</div>
 				<div class="gallery-note">Reference image — finish and lighting vary by production batch. Request a physical sample before specifying colour-critical projects.</div>
 			</div>
 		</div>
@@ -66,7 +71,7 @@
 			<span class="eyebrow">Acoustic Wall Panels</span>
 			<h1>Self-Adhesive Acoustic Wall Panel III</h1>
 			<div class="sku">Model DP-132</div>
-			<p class="lede">Self-Adhesive Acoustic Wall Panel III is specified for studios, meeting rooms and classrooms, measuring 2600 × 2400 × 21 mm and built on PET felt. Acoustic performance is rated NRC 0.</p>
+			<p class="lede">Self-Adhesive Acoustic Wall Panel III is specified for studios, meeting rooms and classrooms, measuring 2600 × 2400 × 21 mm and built on PET felt. Acoustic performance is rated NRC 0.80</p>
 			<div class="price-note">Pricing is quoted per project. Unit price depends on finish, thickness and quantity; freight is quoted separately at cost.</div>
 			<div class="product-actions">
 				<a class="btn btn--solid" href="mailto:Carter@soundproof-panel.com.cn?subject=Quote%20request%20%E2%80%94%20Self-Adhesive%20Acoustic%20Wall%20Panel%20III%20%28DP-132%29">Request a quote</a>
@@ -186,5 +191,6 @@
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/dumi2026/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
+<script>(function(){var m=document.getElementById('gmain'),ts=document.querySelectorAll('.gthumb');if(!m||!ts.length)return;for(var i=0;i<ts.length;i++){(function(t){t.addEventListener('click',function(){m.src=t.getAttribute('data-full');for(var j=0;j<ts.length;j++)ts[j].classList.remove('on');t.classList.add('on');});})(ts[i]);}})();</script>
 </body>
 </html>
