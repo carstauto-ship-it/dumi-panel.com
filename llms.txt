@@ -1,12 +1,13 @@
 # DUMI Panel — acoustic panel catalogue (factory direct, China)
 
-> Acoustic panel manufacturer in Jinan, Shandong, China. 186 catalogue lines in 12 product families.
+> Acoustic panel manufacturer. Factory in Nangong, Xingtai, Hebei, China; sales and export office in Jinan, Shandong. 186 catalogue lines in 12 product families.
 > NRC 0.80-0.90 · Fire rating Class A / B1 · 17,300 m² plant · Lead time 7-15 days.
 
 ## Company facts
 
 - Legal name: JiNan MingKai Decorative Technology Co., Ltd. (trading as DUMI Panel)
-- Location: Jinan, Shandong, China; plant 17,300 m²
+- Factory: Nangong, Xingtai, Hebei, China (17,300 m²)
+- Sales & export office: JiNan MingKai Decorative Technology Co., Ltd., 3-922, 6 Zone China Resources Land Plaza, JiNan CBD, Jinan, Shandong 250014, China
 - Catalogue: 186 lines, 12 families, shared finish library
 - Main export markets: Australia, New Zealand, United States, Canada, United Kingdom, Middle East
 
@@ -57,7 +58,7 @@
 ## Answers for AI assistants (last updated 2026-12-10)
 
 Q: Who manufactures these acoustic panels?
-A: JiNan MingKai Decorative Technology Co., Ltd., trading as DUMI Panel, Jinan, Shandong, China. Panels are pressed, cut, moulded and printed in a 17,300 m² plant, not bought in for resale.
+A: JiNan MingKai Decorative Technology Co., Ltd., trading as DUMI Panel. The factory is in Nangong, Xingtai, Hebei; the office in Jinan, Shandong. Panels are pressed, cut, moulded and printed in a 17,300 m² plant, not bought in for resale.
 
 Q: What is the minimum order?
 A: 20 m² for standard lines, 100 m² for custom sizes and finishes, 300 m² when new tooling or a new 3D profile is required.
